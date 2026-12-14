@@ -1,0 +1,540 @@
+{
+  "nav": {
+    "home": "Feed",
+    "messages": "Mensajes",
+    "groups": "Grupos",
+    "notifications": "Notificaciones",
+    "profile": "Perfil"
+  },
+  "cta": {
+    "primary": "Abrir Feed"
+  },
+  "footer": {
+    "tagline": "Ver. Chatear. Conectar.",
+    "rights": "Todos los derechos reservados."
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "subtitle": "Todo lo que importa, nada que no.",
+    "unreadBadge": "{count} sin leer",
+    "markAllRead": "Marcar todo como leído",
+    "clearAll": "Limpiar todo",
+    "emptyTitle": "Ya estás al día",
+    "emptyBody": "No hay notificaciones en esta categoría en este momento.",
+    "dismiss": "Descartar notificación",
+    "filters": [
+      "All",
+      "Likes",
+      "Comments",
+      "Follows",
+      "Messages"
+    ],
+    "items": [
+      {
+        "id": "n1",
+        "type": "like",
+        "actor": "Mara Lindqvist",
+        "action": "liked your video",
+        "timestamp": "2m",
+        "read": false
+      },
+      {
+        "id": "n2",
+        "type": "message",
+        "actor": "Theo Banks",
+        "action": "sent you a new message",
+        "timestamp": "14m",
+        "read": false
+      },
+      {
+        "id": "n3",
+        "type": "comment",
+        "actor": "Priya Nair",
+        "action": "commented: \"this is so good\"",
+        "timestamp": "1h",
+        "read": false
+      },
+      {
+        "id": "n4",
+        "type": "follow",
+        "actor": "Dax Okafor",
+        "action": "started following you",
+        "timestamp": "3h",
+        "read": true
+      },
+      {
+        "id": "n5",
+        "type": "like",
+        "actor": "Suki Tanaka",
+        "action": "liked your comment",
+        "timestamp": "Yesterday",
+        "read": true
+      },
+      {
+        "id": "n6",
+        "type": "comment",
+        "actor": "Noah Fischer",
+        "action": "replied to your comment",
+        "timestamp": "2d",
+        "read": true
+      }
+    ]
+  },
+  "profile": {
+    "header": {
+      "name": "Amara Diallo",
+      "username": "@amara.creates",
+      "location": "Lagos, Nigeria",
+      "joined": "En muona desde 2022",
+      "bio": "Narradora visual que comparte clips de danza, sesiones de estudio nocturnas y los amigos que hacen que el caos valga la pena.",
+      "bioEditLabel": "Editar tu biografía",
+      "avatarAlt": "Retrato de Amara sonriendo al aire libre",
+      "verifiedLabel": "Creador verificado",
+      "follow": "Seguir",
+      "following": "Siguiendo",
+      "editProfile": "Editar perfil",
+      "doneEditing": "Listo",
+      "messageLabel": "Enviar un mensaje directo"
+    },
+    "stats": {
+      "ariaLabel": "Estadísticas del perfil",
+      "posts": "Publicaciones",
+      "followers": "Seguidores",
+      "following": "Siguiendo"
+    },
+    "tabs": {
+      "posts": "Publicaciones",
+      "saved": "Guardado",
+      "tagged": "Etiquetado",
+      "emptySaved": "Las publicaciones que guardes aparecerán aquí.",
+      "emptyTagged": "Aún no hay nada en lo que estés etiquetado."
+    },
+    "grid": {
+      "openLabel": "Abrir publicación"
+    },
+    "modal": {
+      "close": "Cerrar publicación",
+      "previous": "Publicación anterior",
+      "next": "Siguiente publicación",
+      "likes": "Me gusta",
+      "comments": "Comentarios"
+    },
+    "posts": [
+      {
+        "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/111771245d6f46cda3e8446cbc053de2.jpg",
+        "alt": "Dancer spinning on a rooftop at sunset",
+        "likes": 15400,
+        "comments": 312,
+        "caption": "Golden hour and one take. Sometimes the best clips happen when you stop overthinking it."
+      },
+      {
+        "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/302de3144fd8446db6e792f4c4d83cc3.jpg",
+        "alt": "Friends laughing together at a street food market",
+        "likes": 9800,
+        "comments": 201,
+        "caption": "Found the best suya stand in the city with this crew. Already planning the next trip back."
+      },
+      {
+        "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/920b6a72a8c6417db28bc8c5a0a0aa6c.jpg",
+        "alt": "Home studio setup with a microphone and soft lighting",
+        "likes": 7200,
+        "comments": 164,
+        "caption": "New track dropping soon. Three weeks of 2am sessions finally paying off."
+      },
+      {
+        "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/5bd15a6e9e7d4424b52cb3ddbf2d2811.jpg",
+        "alt": "Group dance rehearsal in a mirrored studio",
+        "likes": 21300,
+        "comments": 489,
+        "caption": "Rehearsal week with the whole crew. This routine nearly broke us but it was worth it."
+      },
+      {
+        "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/826c90426e8e427a85349e1090b38967.jpg",
+        "alt": "City skyline view from an apartment balcony at night",
+        "likes": 6400,
+        "comments": 98,
+        "caption": "Quiet night in before the tour starts. Soaking in this view while I still can."
+      },
+      {
+        "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/ac7a73538c1347e1ba6fbbae7ced1dda.jpg",
+        "alt": "Photographer shooting a portrait in golden light",
+        "likes": 11200,
+        "comments": 230,
+        "caption": "Behind the scenes from today's shoot. Grateful for a team that makes every frame count."
+      }
+    ]
+  },
+  "groups": {
+    "eyebrow": "Chats grupales",
+    "title": "Tus grupos",
+    "subtitle": "Mantente cerca de los círculos que importan, desde cenas familiares hasta conversaciones de emprendedores.",
+    "sidebar": {
+      "searchPlaceholder": "Buscar grupos"
+    },
+    "header": {
+      "membersCount": "{count} miembros",
+      "infoButtonLabel": "Mostrar información del grupo",
+      "closeInfoLabel": "Cerrar información del grupo"
+    },
+    "info": {
+      "descriptionHeading": "Acerca de este grupo",
+      "membersHeading": "Miembros ({count})",
+      "roleAdmin": "Administrador",
+      "roleMember": "Miembro",
+      "onlineLabel": "En línea",
+      "offlineLabel": "Desconectado"
+    },
+    "chat": {
+      "today": "Hoy",
+      "now": "Ahora",
+      "you": "Tú",
+      "emptyState": "Sin mensajes aún. Saluda al grupo."
+    },
+    "input": {
+      "placeholder": "Mensaje para este grupo",
+      "sendLabel": "Enviar mensaje"
+    },
+    "messagePlaceholder": "¿En qué estás pensando?",
+    "search": "Buscar grupos"
+  },
+  "dm": {
+    "title": "Mensajes",
+    "subtitle": "Ponte al día con tus círculos más cercanos y mantén todos los hilos en un solo lugar.",
+    "searchPlaceholder": "Buscar conversaciones",
+    "backLabel": "Volver a conversaciones",
+    "emptyResults": {
+      "title": "No se encontraron conversaciones",
+      "subtitle": "Intenta buscar un nombre diferente."
+    },
+    "noChatSelected": {
+      "title": "Selecciona una conversación",
+      "subtitle": "Elige un chat de la lista para comenzar a mensajear."
+    },
+    "status": {
+      "online": "En línea",
+      "offline": "Desconectado"
+    },
+    "input": {
+      "placeholder": "Escribe un mensaje...",
+      "attachLabel": "Adjuntar archivo",
+      "photoLabel": "Adjuntar foto",
+      "emojiLabel": "Añadir emoji",
+      "sendLabel": "Enviar mensaje",
+      "nowLabel": "Hace un momento"
+    },
+    "chats": [
+      {
+        "id": "maya",
+        "name": "Maya Chen",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Maya%20Chen",
+        "preview": "Sent you the files for review",
+        "time": "2m",
+        "unread": 2,
+        "online": true
+      },
+      {
+        "id": "jordan",
+        "name": "Jordan Lee",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Jordan%20Lee",
+        "preview": "Can we reschedule the call?",
+        "time": "18m",
+        "unread": 0,
+        "online": true
+      },
+      {
+        "id": "priya",
+        "name": "Priya Nandan",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Priya%20Nandan",
+        "preview": "Loved the sunset shot!",
+        "time": "1h",
+        "unread": 1,
+        "online": false
+      },
+      {
+        "id": "theo",
+        "name": "Theo Martins",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Theo%20Martins",
+        "preview": "See you at the gym tomorrow",
+        "time": "3h",
+        "unread": 0,
+        "online": false
+      },
+      {
+        "id": "aiko",
+        "name": "Aiko Tanaka",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aiko%20Tanaka",
+        "preview": "Thanks for the recommendation!",
+        "time": "Yesterday",
+        "unread": 0,
+        "online": true
+      },
+      {
+        "id": "sam",
+        "name": "Sam Okafor",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sam%20Okafor",
+        "preview": "That meme killed me",
+        "time": "2d",
+        "unread": 3,
+        "online": false
+      }
+    ],
+    "conversations": [
+      {
+        "chatId": "maya",
+        "messages": [
+          {
+            "sender": "them",
+            "text": "Hey! Did you get a chance to look at the mockups?",
+            "time": "10:02 AM"
+          },
+          {
+            "sender": "me",
+            "text": "Just opened them now, looking great so far",
+            "time": "10:05 AM",
+            "read": true
+          },
+          {
+            "sender": "them",
+            "text": "Sent you the files for review",
+            "time": "10:07 AM"
+          },
+          {
+            "sender": "me",
+            "text": "Perfect, I'll go through them this afternoon",
+            "time": "10:08 AM",
+            "read": true
+          }
+        ]
+      },
+      {
+        "chatId": "jordan",
+        "messages": [
+          {
+            "sender": "them",
+            "text": "Are we still on for the 3pm call?",
+            "time": "9:40 AM"
+          },
+          {
+            "sender": "me",
+            "text": "Actually, can we reschedule the call?",
+            "time": "9:44 AM",
+            "read": true
+          },
+          {
+            "sender": "them",
+            "text": "Sure, how about tomorrow morning?",
+            "time": "9:46 AM"
+          }
+        ]
+      },
+      {
+        "chatId": "priya",
+        "messages": [
+          {
+            "sender": "them",
+            "text": "Loved the sunset shot you posted!",
+            "time": "Yesterday"
+          },
+          {
+            "sender": "me",
+            "text": "Thank you! Took like 20 tries haha",
+            "time": "Yesterday",
+            "read": true
+          },
+          {
+            "sender": "them",
+            "text": "Worth every try",
+            "time": "Yesterday"
+          }
+        ]
+      },
+      {
+        "chatId": "theo",
+        "messages": [
+          {
+            "sender": "me",
+            "text": "Still on for the gym tomorrow?",
+            "time": "Mon",
+            "read": true
+          },
+          {
+            "sender": "them",
+            "text": "See you at the gym tomorrow, 7am sharp",
+            "time": "Mon"
+          }
+        ]
+      },
+      {
+        "chatId": "aiko",
+        "messages": [
+          {
+            "sender": "them",
+            "text": "That ramen place you mentioned was incredible",
+            "time": "Sun"
+          },
+          {
+            "sender": "me",
+            "text": "Right? Thanks for the recommendation!",
+            "time": "Sun",
+            "read": true
+          },
+          {
+            "sender": "them",
+            "text": "Anytime, glad you liked it",
+            "time": "Sun"
+          }
+        ]
+      },
+      {
+        "chatId": "sam",
+        "messages": [
+          {
+            "sender": "them",
+            "text": "Did you see the group chat today",
+            "time": "2d"
+          },
+          {
+            "sender": "them",
+            "text": "That meme killed me",
+            "time": "2d"
+          },
+          {
+            "sender": "me",
+            "text": "I'm still laughing, send more",
+            "time": "2d",
+            "read": false
+          }
+        ]
+      }
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "La app social todo en uno",
+      "title": "es donde tu feed, tus amigos y tus grupos finalmente se sienten como un solo lugar.",
+      "subtitle": "Desplázate por un feed de videos cortos diseñado para descubrir, deslízate hacia mensajes directos que se sienten personales, mantén a tus grupos unidos en chats grupales y recibe notificaciones sin ruido.",
+      "primaryCta": "Abre tu feed",
+      "secondaryCta": "Crea tu perfil",
+      "mockHandle": "@mira.codes",
+      "mockCaption": "Hora dorada en la azotea, nueva rutina esta noche",
+      "mockLikes": "18.2K",
+      "mockComments": "642"
+    },
+    "feed": {
+      "eyebrow": "Tu feed",
+      "title": "Un feed que realmente te entiende",
+      "subtitle": "Vertical, pantalla completa, infinitamente desplazable, el feed de descubrimiento te muestra creadores y clips seleccionados para ti, no solo a quienes sigues.",
+      "items": [
+        {
+          "creator": "Lena Ortiz",
+          "handle": "@lena.moves",
+          "caption": "Street dance practice before the show",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/152f8e1a304748dea12c26cf22b1f078.jpg",
+          "likes": "24.8K",
+          "comments": "1.2K"
+        },
+        {
+          "creator": "Kofi Mensah",
+          "handle": "@kofi.grills",
+          "caption": "Night market skewers, five minute recipe",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/e2d892d7817a4d3782fbb1c083f7d987.jpg",
+          "likes": "31.4K",
+          "comments": "980"
+        },
+        {
+          "creator": "Sana Patel",
+          "handle": "@sana.paints",
+          "caption": "Timelapse of today's mural in progress",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/0c34d46c141c484989848808918de79a.jpg",
+          "likes": "15.9K",
+          "comments": "540"
+        },
+        {
+          "creator": "Theo Brandt",
+          "handle": "@theo.surfs",
+          "caption": "Dawn patrol, glassy and cold",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/facb19d6836e4b8c8dd292b5f1171017.jpg",
+          "likes": "42.1K",
+          "comments": "1.6K"
+        },
+        {
+          "creator": "Nia Williams",
+          "handle": "@nia.andpup",
+          "caption": "Teaching the new puppy to sit, day three",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/37d13ea2f39e42f8bfc9e46b3c5e310a.jpg",
+          "likes": "52.3K",
+          "comments": "2.1K"
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "Cuatro apps, un solo lugar",
+      "title": "Todo lo que hacen tus otras apps, sin cambiar de app",
+      "subtitle": "muona toma las partes de las redes sociales que realmente funcionan: un feed de descubrimiento, mensajería personal, chat grupal y notificaciones silenciosas, y las reúne en una app coherente.",
+      "items": [
+        {
+          "icon": "feed",
+          "title": "TikTok-style discovery feed",
+          "description": "Full-screen vertical video, smart recommendations, and sound-on scrolling built for finding something new every time.",
+          "href": "#feed",
+          "cta": "Browse the feed"
+        },
+        {
+          "icon": "messages",
+          "title": "Instagram-style direct messages",
+          "description": "Quick replies, shared media, read receipts, and a calm one-to-one thread that feels personal, not transactional.",
+          "href": "/messages",
+          "cta": "Open messages"
+        },
+        {
+          "icon": "groups",
+          "title": "WhatsApp-style group chats",
+          "description": "Keep your crew, your team, or your family in one thread with media sharing and simple, reliable group tools.",
+          "href": "/groups",
+          "cta": "View groups"
+        },
+        {
+          "icon": "notifications",
+          "title": "Minimal notifications, on purpose",
+          "description": "A clean, ordered list of what matters, no stacked counters, no dense dropdown to dig through.",
+          "href": "/notifications",
+          "cta": "See notifications"
+        }
+      ]
+    },
+    "notifications": {
+      "eyebrow": "Notificaciones, reinventadas",
+      "title": "Todo lo que el icono de campana de Facebook no es",
+      "subtitle": "La mayoría de las apps te abruman con un menú desplegable desordenado con contadores rojos acumulándose. muona lo mantiene en una lista corta y tranquila que realmente puedes leer.",
+      "ctaLabel": "Ver todas las notificaciones",
+      "items": [
+        {
+          "type": "like",
+          "text": "Theo Brandt liked your clip",
+          "time": "2m"
+        },
+        {
+          "type": "message",
+          "text": "New message from Sana Patel",
+          "time": "14m"
+        },
+        {
+          "type": "group",
+          "text": "Weekend Crew: 3 new photos shared",
+          "time": "1h"
+        },
+        {
+          "type": "system",
+          "text": "Your profile picture update was saved",
+          "time": "3h"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Tu vida social completa, una app tranquila",
+      "subtitle": "Crea tu perfil, inicia un grupo y descubre por qué tu feed y tu bandeja de entrada finalmente se sienten que pertenecen juntas.",
+      "primaryCta": "Crea tu perfil",
+      "secondaryCta": "Inicia un grupo"
+    }
+  }
+}

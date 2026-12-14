@@ -1,0 +1,40 @@
+{
+  "brand": {
+    "name": "muona",
+    "tagline": "Watch. Chat. Connect.",
+    "logoUrl": null
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "messages",
+      "href": "/messages"
+    },
+    {
+      "key": "groups",
+      "href": "/groups"
+    },
+    {
+      "key": "notifications",
+      "href": "/notifications"
+    },
+    {
+      "key": "profile",
+      "href": "/profile"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "/"
+  },
+  "footerColumns": [],
+  "socialLinks": [],
+  "motion": {
+    "intensity": 7
+  },
+  "navbarVariant": "minimal",
+  "footerVariant": "simple"
+}
