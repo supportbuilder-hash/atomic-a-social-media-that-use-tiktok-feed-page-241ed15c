@@ -4,7 +4,9 @@
     "messages": "Messages",
     "groups": "Groups",
     "notifications": "Notifications",
-    "profile": "Profile"
+    "profile": "Profile",
+    "discover": "Discover",
+    "ai": "AI Code"
   },
   "cta": {
     "primary": "Open Feed"
@@ -12,6 +14,40 @@
   "footer": {
     "tagline": "Watch. Chat. Connect.",
     "rights": "All rights reserved."
+  },
+  "ai": {
+    "eyebrow": "AI-Powered",
+    "title": "Describe it in plain English, get working code",
+    "subtitle": "Turn a plain English explanation into real, working code in seconds, no boilerplate, no searching through docs.",
+    "inputPlaceholder": "e.g. Write a function that reverses a string in Python",
+    "languageLabel": "Target language",
+    "generateButton": "Generate code",
+    "generating": "Generating…",
+    "resultTitle": "Generated code",
+    "copyCode": "Copy code",
+    "copied": "Copied!",
+    "pushToGithub": "Push to GitHub",
+    "pushing": "Pushing…",
+    "pushed": "Pushed to GitHub!",
+    "emptyState": "Your generated code will appear here once you describe what you want to build.",
+    "features": {
+      "eyebrow": "Why muona AI",
+      "title": "Built for builders",
+      "items": [
+        {
+          "title": "Plain English to code",
+          "description": "Describe what you want to build in everyday language and watch it turn into clean, working code instantly."
+        },
+        {
+          "title": "Multi-language support",
+          "description": "Generate code across popular languages and frameworks, from Python and JavaScript to Swift and Go."
+        },
+        {
+          "title": "One-click push to GitHub",
+          "description": "Skip the copy-paste dance. Send your generated code straight to a GitHub repository with a single click."
+        }
+      ]
+    }
   },
   "notifications": {
     "title": "Notifications",
@@ -536,5 +572,19 @@
       "primaryCta": "Create your profile",
       "secondaryCta": "Start a group"
     }
+  },
+  "discover": {
+    "clearSearch": "Clear",
+    "contentTitle": "Explore AI Code Generators",
+    "eyebrow": "Discover",
+    "followLabel": "Follow",
+    "followingLabel": "Following",
+    "noUsersFound": "No creators found. Try a different search.",
+    "searchPlaceholder": "Search creators or tools…",
+    "subtitle": "Find AI tools that turn your ideas into working code.",
+    "title": "Discover",
+    "trendingTitle": "Trending Now",
+    "usersTitle": "Top Creators",
+    "verifiedLabel": "Verified"
   }
 }

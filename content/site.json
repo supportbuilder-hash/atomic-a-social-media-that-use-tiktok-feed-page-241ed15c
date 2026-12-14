@@ -10,6 +10,14 @@
       "href": "/"
     },
     {
+      "key": "discover",
+      "href": "/discover"
+    },
+    {
+      "key": "ai",
+      "href": "/ai"
+    },
+    {
       "key": "messages",
       "href": "/messages"
     },

@@ -4,7 +4,9 @@
     "messages": "Mensajes",
     "groups": "Grupos",
     "notifications": "Notificaciones",
-    "profile": "Perfil"
+    "profile": "Perfil",
+    "discover": "Descubrir",
+    "ai": "AI Code"
   },
   "cta": {
     "primary": "Abrir Feed"
@@ -13,6 +15,40 @@
     "tagline": "Ver. Chatear. Conectar.",
     "rights": "Todos los derechos reservados."
   },
+  "ai": {
+    "eyebrow": "Impulsado por IA",
+    "title": "Describe en inglés simple, obtén código funcional",
+    "subtitle": "Convierte una explicación en inglés simple en código real y funcional en segundos, sin boilerplate, sin buscar en documentos.",
+    "inputPlaceholder": "p. ej. Escribe una función que invierta una cadena en Python",
+    "languageLabel": "Lenguaje de destino",
+    "generateButton": "Generar código",
+    "generating": "Generando…",
+    "resultTitle": "Código generado",
+    "copyCode": "Copiar código",
+    "copied": "¡Copiado!",
+    "pushToGithub": "Enviar a GitHub",
+    "pushing": "Enviando…",
+    "pushed": "¡Enviado a GitHub!",
+    "emptyState": "Tu código generado aparecerá aquí una vez que describas qué quieres construir.",
+    "features": {
+      "eyebrow": "Por qué muona AI",
+      "title": "Hecho para creadores",
+      "items": [
+        {
+          "title": "Plain English to code",
+          "description": "Describe what you want to build in everyday language and watch it turn into clean, working code instantly."
+        },
+        {
+          "title": "Multi-language support",
+          "description": "Generate code across popular languages and frameworks, from Python and JavaScript to Swift and Go."
+        },
+        {
+          "title": "One-click push to GitHub",
+          "description": "Skip the copy-paste dance. Send your generated code straight to a GitHub repository with a single click."
+        }
+      ]
+    }
+  },
   "notifications": {
     "title": "Notificaciones",
     "subtitle": "Todo lo que importa, nada que no.",
@@ -20,7 +56,7 @@
     "markAllRead": "Marcar todo como leído",
     "clearAll": "Limpiar todo",
     "emptyTitle": "Ya estás al día",
-    "emptyBody": "No hay notificaciones en esta categoría en este momento.",
+    "emptyBody": "Sin notificaciones en esta categoría por ahora.",
     "dismiss": "Descartar notificación",
     "filters": [
       "All",
@@ -87,14 +123,14 @@
       "location": "Lagos, Nigeria",
       "joined": "En muona desde 2022",
       "bio": "Narradora visual que comparte clips de danza, sesiones de estudio nocturnas y los amigos que hacen que el caos valga la pena.",
-      "bioEditLabel": "Editar tu biografía",
+      "bioEditLabel": "Edita tu biografía",
       "avatarAlt": "Retrato de Amara sonriendo al aire libre",
       "verifiedLabel": "Creador verificado",
       "follow": "Seguir",
       "following": "Siguiendo",
       "editProfile": "Editar perfil",
       "doneEditing": "Listo",
-      "messageLabel": "Enviar un mensaje directo"
+      "messageLabel": "Enviar mensaje directo"
     },
     "stats": {
       "ariaLabel": "Estadísticas del perfil",
@@ -104,10 +140,10 @@
     },
     "tabs": {
       "posts": "Publicaciones",
-      "saved": "Guardado",
-      "tagged": "Etiquetado",
+      "saved": "Guardadas",
+      "tagged": "Etiquetadas",
       "emptySaved": "Las publicaciones que guardes aparecerán aquí.",
-      "emptyTagged": "Aún no hay nada en lo que estés etiquetado."
+      "emptyTagged": "Aún no te han etiquetado en nada."
     },
     "grid": {
       "openLabel": "Abrir publicación"
@@ -167,7 +203,7 @@
   "groups": {
     "eyebrow": "Chats grupales",
     "title": "Tus grupos",
-    "subtitle": "Mantente cerca de los círculos que importan, desde cenas familiares hasta conversaciones de emprendedores.",
+    "subtitle": "Mantente cerca de los círculos que importan, desde cenas familiares hasta charlas de emprendedores a altas horas de la noche.",
     "sidebar": {
       "searchPlaceholder": "Buscar grupos"
     },
@@ -194,12 +230,12 @@
       "placeholder": "Mensaje para este grupo",
       "sendLabel": "Enviar mensaje"
     },
-    "messagePlaceholder": "¿En qué estás pensando?",
+    "messagePlaceholder": "¿Qué te ronda por la cabeza?",
     "search": "Buscar grupos"
   },
   "dm": {
     "title": "Mensajes",
-    "subtitle": "Ponte al día con tus círculos más cercanos y mantén todos los hilos en un solo lugar.",
+    "subtitle": "Mantente en contacto con tus círculos más cercanos y guarda todas las conversaciones en un solo lugar.",
     "searchPlaceholder": "Buscar conversaciones",
     "backLabel": "Volver a conversaciones",
     "emptyResults": {
@@ -208,7 +244,7 @@
     },
     "noChatSelected": {
       "title": "Selecciona una conversación",
-      "subtitle": "Elige un chat de la lista para comenzar a mensajear."
+      "subtitle": "Elige un chat de la lista para empezar a mensajear."
     },
     "status": {
       "online": "En línea",
@@ -412,7 +448,7 @@
     "hero": {
       "eyebrow": "La app social todo en uno",
       "title": "es donde tu feed, tus amigos y tus grupos finalmente se sienten como un solo lugar.",
-      "subtitle": "Desplázate por un feed de videos cortos diseñado para descubrir, deslízate hacia mensajes directos que se sienten personales, mantén a tus grupos unidos en chats grupales y recibe notificaciones sin ruido.",
+      "subtitle": "Desplázate por un feed de videos cortos diseñado para descubrir, accede a mensajes directos que se sienten personales, mantén a tus grupos unidos en chats grupales y recibe notificaciones sin ruido.",
       "primaryCta": "Abre tu feed",
       "secondaryCta": "Crea tu perfil",
       "mockHandle": "@mira.codes",
@@ -423,7 +459,7 @@
     "feed": {
       "eyebrow": "Tu feed",
       "title": "Un feed que realmente te entiende",
-      "subtitle": "Vertical, pantalla completa, infinitamente desplazable, el feed de descubrimiento te muestra creadores y clips seleccionados para ti, no solo a quienes sigues.",
+      "subtitle": "Vertical, pantalla completa, infinitamente desplazable, el feed de descubrimiento muestra creadores y clips seleccionados para ti, no solo a quienes sigues.",
       "items": [
         {
           "creator": "Lena Ortiz",
@@ -505,7 +541,7 @@
     "notifications": {
       "eyebrow": "Notificaciones, reinventadas",
       "title": "Todo lo que el icono de campana de Facebook no es",
-      "subtitle": "La mayoría de las apps te abruman con un menú desplegable desordenado con contadores rojos acumulándose. muona lo mantiene en una lista corta y tranquila que realmente puedes leer.",
+      "subtitle": "La mayoría de apps te entierran en un menú desplegable desordenado con contadores rojos acumulándose. muona lo mantiene en una lista corta y tranquila que realmente puedes leer.",
       "ctaLabel": "Ver todas las notificaciones",
       "items": [
         {
@@ -532,9 +568,23 @@
     },
     "cta": {
       "title": "Tu vida social completa, una app tranquila",
-      "subtitle": "Crea tu perfil, inicia un grupo y descubre por qué tu feed y tu bandeja de entrada finalmente se sienten que pertenecen juntas.",
+      "subtitle": "Crea tu perfil, inicia un grupo y descubre por qué tu feed e inbox finalmente se sienten que pertenecen juntos.",
       "primaryCta": "Crea tu perfil",
-      "secondaryCta": "Inicia un grupo"
+      "secondaryCta": "Iniciar un grupo"
     }
+  },
+  "discover": {
+    "clearSearch": "Limpiar",
+    "contentTitle": "Explora Generadores de Código IA",
+    "eyebrow": "Descubrir",
+    "followLabel": "Seguir",
+    "followingLabel": "Siguiendo",
+    "noUsersFound": "No se encontraron creadores. Intenta una búsqueda diferente.",
+    "searchPlaceholder": "Buscar creadores o herramientas…",
+    "subtitle": "Encuentra herramientas IA que conviertan tus ideas en código funcional.",
+    "title": "Descubrir",
+    "trendingTitle": "Tendencias Ahora",
+    "usersTitle": "Creadores Destacados",
+    "verifiedLabel": "Verificado"
   }
 }
