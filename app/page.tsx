@@ -157,58 +157,58 @@ export default function HomePage() {
 
       {/* Feed showcase */}
       <Reveal>
-        <section id="feed" className="mx-auto max-w-7xl px-6 py-20 md:py-28">
-          <div className="mx-auto max-w-2xl text-center">
-            <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-              {t("home.feed.eyebrow")}
-            </span>
-            <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight sm:text-4xl">
-              {t("home.feed.title")}
-            </h2>
-            <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
-              {t("home.feed.subtitle")}
-            </p>
-          </div>
+        <section id="feed" className="border-t border-border">
+          <div className="mx-auto max-w-7xl px-6 py-20 md:py-28">
+            <div className="mx-auto max-w-2xl text-center">
+              <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                {t("home.feed.eyebrow")}
+              </span>
+              <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight sm:text-4xl">
+                {t("home.feed.title")}
+              </h2>
+              <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
+                {t("home.feed.subtitle")}
+              </p>
+            </div>
 
-          <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-            {feedItems.map((post, i) => (
-              <Reveal key={i} delay={i * 0.06}>
-                <article className="surface-elevated group relative aspect-[9/16] overflow-hidden rounded-2xl border border-border bg-card">
-                  <img
-                    src={post.image}
-                    alt={`${post.creator ?? "Creator"}: ${post.caption ?? ""}`}
-                    className="absolute inset-0 h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/5 to-transparent" />
-                  <div className="absolute bottom-0 left-0 right-0 p-3">
-                    <p className="truncate text-xs font-semibold text-white">{post.handle}</p>
-                    <p className="mt-1 line-clamp-2 text-xs leading-snug text-white/85">
-                      {post.caption}
-                    </p>
-                    <div className="mt-2 flex items-center gap-3 text-[11px] font-medium text-white/90">
-                      <span className="flex items-center gap-1">
-                        <Heart className="h-3.5 w-3.5" aria-hidden="true" />
-                        {post.likes}
-                      </span>
-                      <span className="flex items-center gap-1">
-                        <FileText className="h-3.5 w-3.5" aria-hidden="true" />
-                        {post.comments}
-                      </span>
+            <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+              {feedItems.map((post, i) => (
+                <Reveal key={i} delay={i * 0.05}>
+                  <div className="group relative aspect-[9/16] overflow-hidden rounded-xl border border-border shadow-[0_1px_2px_rgba(0,0,0,0.04),0_8px_24px_-8px_rgba(0,0,0,0.12)] transition hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none">
+                    <img
+                      src={post.image}
+                      alt={`${post.creator} video thumbnail: ${post.caption}`}
+                      className="absolute inset-0 h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent" />
+                    <div className="absolute inset-x-0 bottom-0 p-3">
+                      <p className="truncate text-xs font-semibold text-white">{post.handle}</p>
+                      <p className="mt-1 line-clamp-2 text-[11px] leading-snug text-white/85">{post.caption}</p>
+                      <div className="mt-2 flex items-center gap-3 text-[11px] text-white/90">
+                        <span className="inline-flex items-center gap-1">
+                          <Heart className="h-3 w-3" aria-hidden="true" />
+                          {post.likes}
+                        </span>
+                        <span className="inline-flex items-center gap-1">
+                          <FileText className="h-3 w-3" aria-hidden="true" />
+                          {post.comments}
+                        </span>
+                      </div>
                     </div>
                   </div>
-                </article>
-              </Reveal>
-            ))}
+                </Reveal>
+              ))}
+            </div>
           </div>
         </section>
       </Reveal>
 
-      {/* Core experiences bento */}
+      {/* Experience */}
       <Reveal>
-        <section id="experience" className="bg-muted/40 py-20 md:py-28">
-          <div className="mx-auto max-w-7xl px-6">
-            <div className="max-w-2xl">
+        <section id="experience" className="border-t border-border bg-secondary/40">
+          <div className="mx-auto max-w-7xl px-6 py-20 md:py-28">
+            <div className="mx-auto max-w-2xl text-center">
               <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                 {t("home.experience.eyebrow")}
               </span>
@@ -220,120 +220,102 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="mt-12 grid grid-cols-1 gap-6">
+            <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-3">
               {feedCard && (
-                <Reveal>
+                <Reveal className="lg:col-span-2 lg:row-span-2">
                   <Link
                     href={feedCard.href}
-                    className="surface-elevated group flex flex-col items-start gap-6 rounded-2xl border border-border bg-card p-8 transition hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none sm:flex-row sm:items-center"
+                    className="group flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-border bg-gradient-brand p-8 text-primary-foreground shadow-glow transition hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none"
                   >
-                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                      {EXPERIENCE_ICON_MAP[feedCard.icon] ?? <Eye className="h-6 w-6" aria-hidden="true" />}
-                    </span>
-                    <div className="flex-1">
-                      <h3 className="text-xl font-semibold tracking-tight">{feedCard.title}</h3>
-                      <p className="mt-2 max-w-2xl text-pretty leading-relaxed text-muted-foreground">
+                    <div>
+                      <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/15">
+                        {EXPERIENCE_ICON_MAP[feedCard.icon] ?? <Eye className="h-6 w-6" aria-hidden="true" />}
+                      </span>
+                      <h3 className="mt-6 text-2xl font-bold tracking-tight">{feedCard.title}</h3>
+                      <p className="mt-3 max-w-md text-pretty text-sm leading-relaxed text-primary-foreground/85">
                         {feedCard.description}
                       </p>
-                      <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                        {feedCard.cta}
-                        <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true" />
-                      </span>
                     </div>
+                    <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold">
+                      {feedCard.cta}
+                      <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1 motion-reduce:transition-none" aria-hidden="true" />
+                    </span>
                   </Link>
                 </Reveal>
               )}
 
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
-                {restExperience.map((item, i) => (
-                  <Reveal key={i} delay={i * 0.08}>
-                    <Link
-                      href={item.href}
-                      className="surface-elevated group flex h-full flex-col rounded-2xl border border-border bg-card p-6 transition hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none"
-                    >
+              {restExperience.map((item) => (
+                <Reveal key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="group flex h-full flex-col justify-between rounded-2xl border border-border bg-card p-7 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_8px_24px_-8px_rgba(0,0,0,0.12)] transition hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none"
+                  >
+                    <div>
                       <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                        {EXPERIENCE_ICON_MAP[item.icon] ?? <Bell className="h-6 w-6" aria-hidden="true" />}
+                        {EXPERIENCE_ICON_MAP[item.icon] ?? <Eye className="h-6 w-6" aria-hidden="true" />}
                       </span>
-                      <h3 className="mt-5 text-lg font-semibold tracking-tight">{item.title}</h3>
-                      <p className="mt-2 flex-1 text-pretty text-sm leading-relaxed text-muted-foreground">
+                      <h3 className="mt-6 text-lg font-bold tracking-tight">{item.title}</h3>
+                      <p className="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground">
                         {item.description}
                       </p>
-                      <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                        {item.cta}
-                        <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true" />
-                      </span>
-                    </Link>
-                  </Reveal>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-      </Reveal>
-
-      {/* Notifications spotlight */}
-      <Reveal>
-        <section id="notifications-preview" className="mx-auto max-w-7xl px-6 py-20 md:py-28">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
-            <div>
-              <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                {t("home.notifications.eyebrow")}
-              </span>
-              <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight sm:text-4xl">
-                {t("home.notifications.title")}
-              </h2>
-              <p className="mt-4 max-w-md text-pretty leading-relaxed text-muted-foreground">
-                {t("home.notifications.subtitle")}
-              </p>
-              <Link
-                href="/notifications"
-                className="mt-7 inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground transition hover:-translate-y-0.5 hover:bg-accent motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              >
-                {t("home.notifications.ctaLabel")}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
-
-            <div className="rounded-2xl border border-border bg-card p-3 shadow-glow">
-              <ul className="divide-y divide-border">
-                {notificationItems.map((n, i) => (
-                  <li key={i} className="flex items-center gap-4 px-3 py-4">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
-                      {NOTIFICATION_ICON_MAP[n.type] ?? <Bell className="h-4 w-4" aria-hidden="true" />}
+                    </div>
+                    <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+                      {item.cta}
+                      <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1 motion-reduce:transition-none" aria-hidden="true" />
                     </span>
-                    <span className="flex-1 text-sm text-foreground">{n.text}</span>
-                    <span className="shrink-0 text-xs text-muted-foreground">{n.time}</span>
-                  </li>
-                ))}
-              </ul>
+                  </Link>
+                </Reveal>
+              ))}
             </div>
           </div>
         </section>
       </Reveal>
 
-      {/* Final CTA */}
+      {/* Notifications preview */}
       <Reveal>
-        <section id="join" className="mx-auto max-w-7xl px-6 pb-24 md:pb-32">
-          <div className="rounded-2xl bg-gradient-brand px-8 py-16 text-center text-primary-foreground shadow-glow sm:px-16">
-            <h2 className="text-balance text-3xl font-bold tracking-tight sm:text-4xl">
-              {t("home.cta.title")}
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl text-pretty leading-relaxed text-primary-foreground/85">
-              {t("home.cta.subtitle")}
-            </p>
-            <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-              <Link
-                href="/profile"
-                className="inline-flex items-center justify-center whitespace-nowrap rounded-lg bg-background px-6 py-3 text-sm font-semibold text-foreground transition hover:-translate-y-0.5 hover:shadow-lg motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              >
-                {t("home.cta.primaryCta")}
-              </Link>
-              <Link
-                href="/groups"
-                className="glass inline-flex items-center justify-center whitespace-nowrap rounded-lg px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:-translate-y-0.5 motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              >
-                {t("home.cta.secondaryCta")}
-              </Link>
+        <section id="notifications" className="border-t border-border">
+          <div className="mx-auto max-w-7xl px-6 py-20 md:py-28">
+            <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
+              <div>
+                <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                  {t("home.notifications.eyebrow")}
+                </span>
+                <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight sm:text-4xl">
+                  {t("home.notifications.title")}
+                </h2>
+                <p className="mt-4 max-w-md text-pretty leading-relaxed text-muted-foreground">
+                  {t("home.notifications.subtitle")}
+                </p>
+                <Link
+                  href="/notifications"
+                  className="mt-8 inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow transition hover:-translate-y-0.5 hover:shadow-lg motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  {t("home.notifications.cta")}
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+
+              <div className="surface-elevated rounded-2xl border border-border bg-card p-3">
+                <div className="flex items-center justify-between px-3 py-2">
+                  <span className="text-sm font-semibold text-foreground">{t("home.notifications.panelTitle")}</span>
+                  <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <Bell className="h-3.5 w-3.5" aria-hidden="true" />
+                  </span>
+                </div>
+                <ul className="mt-1 divide-y divide-border">
+                  {notificationItems.map((item, i) => (
+                    <li key={i} className="flex items-start gap-3 px-3 py-3">
+                      <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent/15 text-accent">
+                        {NOTIFICATION_ICON_MAP[item.type] ?? <Bell className="h-4 w-4" aria-hidden="true" />}
+                      </span>
+                      <div className="min-w-0">
+                        <p className="text-sm leading-snug text-foreground">{item.text}</p>
+                        <p className="mt-0.5 text-xs text-muted-foreground">{item.time}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </section>

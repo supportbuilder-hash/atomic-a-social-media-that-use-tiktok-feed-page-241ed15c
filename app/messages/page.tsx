@@ -77,7 +77,7 @@ export default function MessagesPage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-8 md:py-12">
       <Reveal>
-        <div className="mb-6">
+        <div className="mb-8">
           <h1 className="text-3xl font-bold tracking-tight text-foreground md:text-4xl">
             {t("dm.title")}
           </h1>
@@ -92,7 +92,7 @@ export default function MessagesPage() {
           {/* Chat list sidebar */}
           <div
             className={cn(
-              "w-full flex-col border-r border-border lg:flex lg:w-80 lg:shrink-0",
+              "w-full flex-col border-r-2 border-border bg-muted/20 lg:flex lg:w-80 lg:shrink-0",
               mobileView === "chat" ? "hidden" : "flex",
             )}
           >
@@ -113,7 +113,7 @@ export default function MessagesPage() {
               </div>
             </div>
 
-            <div className="flex-1 overflow-y-auto p-2">
+            <div className="flex-1 overflow-y-auto p-3">
               {filteredChats.length === 0 ? (
                 <div className="px-4 py-10 text-center">
                   <p className="text-sm font-medium text-foreground">{t("dm.emptyResults.title")}</p>
@@ -176,7 +176,7 @@ export default function MessagesPage() {
           {/* Conversation panel */}
           <div
             className={cn(
-              "flex-1 flex-col lg:flex",
+              "flex-1 flex-col bg-card lg:flex",
               mobileView === "list" ? "hidden" : "flex",
             )}
           >

@@ -140,8 +140,8 @@
     },
     "tabs": {
       "posts": "Publicaciones",
-      "saved": "Guardadas",
-      "tagged": "Etiquetadas",
+      "saved": "Guardado",
+      "tagged": "Etiquetado",
       "emptySaved": "Las publicaciones que guardes aparecerán aquí.",
       "emptyTagged": "Aún no te han etiquetado en nada."
     },
@@ -203,7 +203,7 @@
   "groups": {
     "eyebrow": "Chats grupales",
     "title": "Tus grupos",
-    "subtitle": "Mantente cerca de los círculos que importan, desde cenas familiares hasta charlas de emprendedores a altas horas de la noche.",
+    "subtitle": "Mantente cerca de los círculos que importan, desde cenas familiares hasta conversaciones de emprendedores.",
     "sidebar": {
       "searchPlaceholder": "Buscar grupos"
     },
@@ -230,7 +230,7 @@
       "placeholder": "Mensaje para este grupo",
       "sendLabel": "Enviar mensaje"
     },
-    "messagePlaceholder": "¿Qué te ronda por la cabeza?",
+    "messagePlaceholder": "¿En qué estás pensando?",
     "search": "Buscar grupos"
   },
   "dm": {
@@ -244,7 +244,7 @@
     },
     "noChatSelected": {
       "title": "Selecciona una conversación",
-      "subtitle": "Elige un chat de la lista para empezar a mensajear."
+      "subtitle": "Elige un chat de la lista para comenzar a mensajear."
     },
     "status": {
       "online": "En línea",
@@ -448,7 +448,7 @@
     "hero": {
       "eyebrow": "La app social todo en uno",
       "title": "es donde tu feed, tus amigos y tus grupos finalmente se sienten como un solo lugar.",
-      "subtitle": "Desplázate por un feed de videos cortos diseñado para descubrir, accede a mensajes directos que se sienten personales, mantén a tus grupos unidos en chats grupales y recibe notificaciones sin ruido.",
+      "subtitle": "Desplázate por un feed de videos cortos diseñado para descubrir, accede a mensajes directos que se sienten personales, mantén a tus amigos cerca en chats grupales y recibe notificaciones sin ruido.",
       "primaryCta": "Abre tu feed",
       "secondaryCta": "Crea tu perfil",
       "mockHandle": "@mira.codes",
@@ -506,7 +506,7 @@
     "experience": {
       "eyebrow": "Cuatro apps, un solo lugar",
       "title": "Todo lo que hacen tus otras apps, sin cambiar de app",
-      "subtitle": "muona toma las partes de las redes sociales que realmente funcionan: un feed de descubrimiento, mensajería personal, chat grupal y notificaciones silenciosas, y las reúne en una app coherente.",
+      "subtitle": "muona toma las partes de las redes sociales que realmente funcionan: un feed de descubrimiento, mensajería personal, chat grupal y notificaciones silenciosas, y las reúne en una sola app coherente.",
       "items": [
         {
           "icon": "feed",
@@ -541,8 +541,10 @@
     "notifications": {
       "eyebrow": "Notificaciones, reinventadas",
       "title": "Todo lo que el icono de campana de Facebook no es",
-      "subtitle": "La mayoría de apps te entierran en un menú desplegable desordenado con contadores rojos acumulándose. muona lo mantiene en una lista corta y tranquila que realmente puedes leer.",
+      "subtitle": "La mayoría de las apps te abruman con un menú desplegable desordenado con contadores rojos acumulándose. muona lo mantiene en una lista corta y tranquila que realmente puedes leer.",
       "ctaLabel": "Ver todas las notificaciones",
+      "cta": "Ver todo",
+      "panelTitle": "Notificaciones",
       "items": [
         {
           "type": "like",
@@ -567,9 +569,9 @@
       ]
     },
     "cta": {
-      "title": "Tu vida social completa, una app tranquila",
-      "subtitle": "Crea tu perfil, inicia un grupo y descubre por qué tu feed e inbox finalmente se sienten que pertenecen juntos.",
-      "primaryCta": "Crea tu perfil",
+      "title": "Tu vida social completa, en una app tranquila",
+      "subtitle": "Crea tu perfil, inicia un grupo y descubre por qué tu feed e inbox finalmente se sienten como uno solo.",
+      "primaryCta": "Crear perfil",
       "secondaryCta": "Iniciar un grupo"
     }
   },

@@ -147,7 +147,7 @@ export default function ProfilePage() {
 
         {/* Stats row */}
         <Reveal delay={0.08}>
-          <section aria-label={t("profile.stats.ariaLabel")} className="mt-6 grid grid-cols-3 gap-3 sm:gap-4">
+          <section aria-label={t("profile.stats.ariaLabel")} className="mt-8 grid grid-cols-3 gap-3 sm:gap-4">
             {[
               { value: 128, label: t("profile.stats.posts") },
               { value: 48200, label: t("profile.stats.followers") },
@@ -166,8 +166,8 @@ export default function ProfilePage() {
 
         {/* Tabs + grid */}
         <Reveal delay={0.14}>
-          <section className="mt-10">
-            <div className="flex items-center justify-center gap-1 border-b border-border sm:justify-start">
+          <section className="mt-10 space-y-8 md:mt-12 md:space-y-10">
+            <div className="flex items-center justify-center gap-1 rounded-lg border border-border bg-card/60 px-2 sm:justify-start">
               {tabs.map((tab) => (
                 <button
                   key={tab.key}
@@ -187,7 +187,7 @@ export default function ProfilePage() {
             </div>
 
             {activeTab === "posts" ? (
-              <div className="mt-6 grid grid-cols-3 gap-1.5 sm:gap-3">
+              <div className="grid grid-cols-3 gap-1.5 sm:gap-3">
                 {posts.map((post, i) => (
                   <motion.button
                     key={post.image + i}
@@ -207,7 +207,7 @@ export default function ProfilePage() {
                 ))}
               </div>
             ) : (
-              <div className="mt-10 flex flex-col items-center justify-center gap-3 rounded-lg border border-dashed border-border py-16 text-center">
+              <div className="flex flex-col items-center justify-center gap-3 rounded-lg border border-dashed border-border py-16 text-center">
                 {activeTab === "saved" ? (
                   <Star className="h-8 w-8 text-muted-foreground" aria-hidden="true" />
                 ) : (

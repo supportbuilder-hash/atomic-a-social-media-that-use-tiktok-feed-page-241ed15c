@@ -208,7 +208,7 @@ export default function GroupsPage() {
       id: `local-${Date.now()}`,
       senderId: "me",
       text,
-      time: new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }),
+      time: new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }),
     };
     setMessagesByGroup((prev) => ({
       ...prev,
@@ -227,8 +227,8 @@ export default function GroupsPage() {
   }
 
   return (
-    <main className="mx-auto flex h-[calc(100vh-4rem)] max-w-7xl gap-4 p-4">
-      <Reveal className="hidden w-72 shrink-0 flex-col rounded-xl border border-border bg-card md:flex">
+    <main className="mx-auto flex h-[calc(100vh-4rem)] max-w-7xl gap-4 p-4 md:gap-6">
+      <Reveal className="hidden w-72 shrink-0 flex-col rounded-2xl border border-border bg-card md:flex">
         <div className="flex items-center gap-2 border-b border-border p-3">
           <Search className="h-4 w-4 text-muted-foreground" />
           <input
@@ -272,7 +272,7 @@ export default function GroupsPage() {
         </div>
       </Reveal>
 
-      <Reveal className="flex min-w-0 flex-1 flex-col rounded-xl border border-border bg-card">
+      <Reveal className="flex min-w-0 flex-1 flex-col rounded-2xl border border-border bg-card">
         <div className="flex items-center justify-between border-b border-border p-3">
           <div className="flex min-w-0 items-center gap-3">
             <span
@@ -344,7 +344,7 @@ export default function GroupsPage() {
             initial={{ opacity: 0, x: 24 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: 24 }}
-            className="hidden w-72 shrink-0 flex-col rounded-xl border border-border bg-card p-4 lg:flex"
+            className="hidden w-72 shrink-0 flex-col rounded-2xl border border-border bg-card p-4 lg:flex"
           >
             <div className="flex flex-col items-center gap-2 border-b border-border pb-4">
               <span
